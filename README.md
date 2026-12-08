@@ -1,2 +1,6 @@
-# CA3-LeetCode-C-
+# CA3-LeetCode-C_Rollno-71
 CA3 – LeetCode problem solutions implemented in C
+Student Name- Priyani Nigam 
+Registration Number-12624951
+Course / Section :-P124/D1P2602
+Leedcode Profile :-
